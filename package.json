@@ -1,0 +1,26 @@
+{
+  "name": "ha-intrusion-card",
+  "version": "1.0.0",
+  "description": "Intrusion card for Home Assistant: the addresses banned by CrowdSec and Fail2ban, hour after hour, what they look for and where they come from.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juju35/ha-intrusion-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juju35/ha-intrusion-card/issues"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs && node --check dist/intrusion-card.js",
+    "test": "node --test test/*.test.mjs",
+    "screenshots": "npm run build && node scripts/screenshots/stills.mjs && node scripts/screenshots/animations.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "css-tree": "^3.2.1",
+    "playwright": "^1.66.1"
+  }
+}
