@@ -71,6 +71,7 @@ It works on top of the CrowdSec integrations and of the Fail2ban sensors, togeth
 - One of the integrations above
 - The [History](https://www.home-assistant.io/integrations/history/) integration, with the sensors above recorded: without it, no bans per hour
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (recommended)
