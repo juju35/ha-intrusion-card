@@ -4,7 +4,7 @@
 import { lang, t } from "./helpers.js";
 
 // Options on by default (left out of the YAML while on).
-export const ON_BY_DEFAULT = ["show_title", "show_subtitle", "show_chart", "show_bans", "show_targets", "show_countries", "illustration", "zoom"];
+export const ON_BY_DEFAULT = ["show_title", "show_subtitle", "show_chart", "show_bans", "show_targets", "show_countries", "illustration", "animations", "zoom"];
 export const DEFAULTS = { illustration_theme: "auto", attack_from: 5 };
 // The options whose name is said with another text of the card.
 const LABELS = { title: "ed_title", show_chart: "per_hour", show_bans: "last", show_targets: "targets", show_countries: "countries" };
@@ -32,7 +32,7 @@ export class IntrusionCardEditor extends HTMLElement {
 
   _schema() {
     const tr = (k) => t(this._hass, this._config, k);
-    const toggles = ["show_title", "show_subtitle", "show_chart", "show_bans", "show_targets", "show_countries", "illustration"];
+    const toggles = ["show_title", "show_subtitle", "show_chart", "show_bans", "show_targets", "show_countries", "illustration", "animations"];
     if (this.constructor.mini) toggles.push("zoom");
     return [
       { name: "title", selector: { text: {} } },
