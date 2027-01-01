@@ -1,6 +1,6 @@
 {
   "name": "ha-intrusion-card",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Intrusion card for Home Assistant: the addresses banned by CrowdSec and Fail2ban, hour after hour, what they look for and where they come from.",
   "repository": {
     "type": "git",
